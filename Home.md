@@ -13,6 +13,10 @@ The app will help you sort out all the tasks in the following manner:
 - unavailable tasks will be in the middle
 - completed tasks will be at the bottom
 
+## Screenshots
+[![TfCjNF.png](https://s4.ax1x.com/2021/12/30/TfCjNF.png)](https://imgtu.com/i/TfCjNF)
+[![TfCz9J.png](https://s4.ax1x.com/2021/12/30/TfCz9J.png)](https://imgtu.com/i/TfCz9J)
+
 ## Modifying Categories
 ### Add a category
 Add your categories before being able to add tasks under it. <br/>
