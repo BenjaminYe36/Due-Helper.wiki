@@ -5,8 +5,8 @@ Each Task will contain the following information:
 - a check box that represents completeness
 - a tag that shows its category name
 - the description of this task
-- (if set) a tag of available date (hover to see days difference from today)
-- a tag of due date (hover to see days difference from today)
+- (if set) a tag of available date (hover to see time difference from current moment)
+- a tag of due date (hover to see time difference from current moment)
 
 The app will help you sort out all the tasks in the following manner:
 - available tasks with the closer due date will be towards the top of the list
@@ -14,17 +14,22 @@ The app will help you sort out all the tasks in the following manner:
 - completed tasks will be at the bottom
 
 ## Screenshots
-[![TfCjNF.png](https://s4.ax1x.com/2021/12/30/TfCjNF.png)](https://imgtu.com/i/TfCjNF)
-[![TfCz9J.png](https://s4.ax1x.com/2021/12/30/TfCz9J.png)](https://imgtu.com/i/TfCz9J)
+[![qABGTI.png](https://s1.ax1x.com/2022/03/19/qABGTI.png)](https://imgtu.com/i/qABGTI)
+[![qABIB9.png](https://s1.ax1x.com/2022/03/19/qABIB9.png)](https://imgtu.com/i/qABIB9)
 
 ## Modifying Categories
 ### Add a category
 Add your categories before being able to add tasks under it. <br/>
-You can do that by clicking the new category button on the left side bar.
-### Rename a category
-Double click on the category name under `[Categories]` on the left side bar to enable edit, press enter or click outside the input box to save, press esc to discard changes.
+You can do that by clicking the new category button on the left side bar. <br/>
+You could use the color picker to customize your category tag color.
+### Edit a category
+#### Rename
+- Double click on the category name under `[Categories]` on the left side bar to enable edit name, press enter or click outside the input box to save, press esc to discard changes.
+- Or right click on the category name under `[Categories]` on the left side bar click edit and use the input to rename.
+#### Edit colors
+- Right click on the category name under `[Categories]` on the left side bar click edit and use the color picker to change colors.
 ### Delete a category
-Right click on on the category name under `[Categories]` on the left side bar click delete and confirm the pop confirm message to delete. <br/>
+Right click on the category name under `[Categories]` on the left side bar click delete and confirm the pop confirm message to delete. <br/>
 **Note: Deleting a category will also delete all tasks under it, so be careful!**
 ### Reorder categories
 Click the Reorder button on the left side bar and drag the category names in the list in the popup to reorder them.
@@ -40,7 +45,7 @@ Right click on that task, select delete and confirm pop confirm to delete.
 
 ## The side bar options
 `All Tasks` will show all the tasks you added in this app. <br/>
-`Urgent Tasks` will only show incomplete and available tasks that are due very soon (tasks that due today or tomorrow). <br/>
+`Urgent Tasks` will only show incomplete and available tasks that are due very soon (tasks that due in less than 24 hours). <br/>
 `Current Tasks` will show all available tasks (complete or incomplete). <br/>
 `Future Tasks` will show all unavailable tasks. <br/>
 Under `[Categories]`, clicking on the category name will show all tasks under that category.
@@ -50,4 +55,4 @@ Default settings for grouping by categories is off. You can click the switch in 
 
 ## Data location
 Due helper runs entirely locally, and it stores its data under user data folder. <br/>
- You can open the data file in system explorer by clicking the menu in the top left corner under File -> Open task data location.
+You can open the data file in system explorer by clicking the menu in the top left corner under File -> Open task data location.
