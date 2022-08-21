@@ -68,5 +68,5 @@ Default settings for grouping by categories is off. You can click the switch in 
 
 ## Data location
 Due helper runs entirely locally, and it stores its data under user data folder. <br/>
-You could view the data storage path in `Help & Info` page selected from the side bar. <br/>
+You could view the data storage path in `Settings & Help` page selected from the side bar. <br/>
 You could also click the buttons to copy that path, or open storage folder in explorer.
