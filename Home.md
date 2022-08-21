@@ -49,7 +49,7 @@ Check the checkbox to toggle between complete or incomplete.
 ### Delete a task
 Right click on that task, select delete in the context menu.
 ### Add a subtask
-In the add task or edit task popup, click the `Add sub-task` button, enter the description and click `Add Task`.
+In the add task or edit task popup, click the `Add sub-task` button, enter the description and click `Add sub-task`.
 ### Edit a subtask
 In the sub-tasks section in add task or edit task popup, directly change the sub-task description in the text area.
 ### Delete a subtask
