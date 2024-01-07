@@ -19,9 +19,10 @@ The app will help you sort out all the tasks in the following manner:
 - completed tasks will be at the bottom
 
 ## Screenshots
-[![en-1.png](https://s1.ax1x.com/2022/08/21/vyQ2uR.png)](https://imgse.com/i/vyQ2uR)
-[![en-2.png](https://s1.ax1x.com/2022/08/21/vyQRD1.png)](https://imgse.com/i/vyQRD1)
-[![en-3.png](https://s1.ax1x.com/2022/08/21/vyQcv9.png)](https://imgse.com/i/vyQcv9)
+[![en-1.png](https://i.ibb.co/J7Pk8VD/due-helper-2-3-0-en-1.png)](https://ibb.co/wW168V5)
+[![en-2.png](https://i.ibb.co/0Gb5qXD/due-helper-2-3-0-en-2.png)](https://ibb.co/BCMkLPz)
+[![en-3.png](https://i.ibb.co/4Nc7BvM/due-helper-2-3-0-en-3-local.png)](https://ibb.co/RH19LrP)
+[![en-4.png](https://i.ibb.co/pdxQXfj/due-helper-2-3-0-en-3-web.png)](https://ibb.co/jDTz4yk)
 
 ## Modifying Categories
 ### Add a category
@@ -67,6 +68,11 @@ Under `[Categories]`, clicking on the category name will show all tasks under th
 Default settings for grouping by categories is off. You can click the switch in the top right corner to turn it on. <br/>
 
 ## Data location
-Due helper runs entirely locally, and it stores its data under user data folder. <br/>
+### For the installed local app version
+Due Helper runs entirely locally, and it stores its data under user data folder. <br/>
 You could view the data storage path in `Settings & Help` page selected from the side bar. <br/>
 You could also click the buttons to copy that path, or open storage folder in explorer.
+### For the web app version
+After fetching the static website from GitHub Pages, Due Helper runs entirely locally, and it stores data in the browser localStorage under its deployed origin name. <br/>
+You could view the data usage stats in `Settings & Help` page selected from the side bar. <br/>
+You could also choose to clear all app data (*be careful*), import or export task data (json) on the same page.
