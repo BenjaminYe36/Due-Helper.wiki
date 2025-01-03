@@ -19,10 +19,10 @@ The app will help you sort out all the tasks in the following manner:
 - completed tasks will be at the bottom
 
 ## Screenshots
-[![en-1.png](https://i.ibb.co/J7Pk8VD/due-helper-2-3-0-en-1.png)](https://ibb.co/wW168V5)
-[![en-2.png](https://i.ibb.co/0Gb5qXD/due-helper-2-3-0-en-2.png)](https://ibb.co/BCMkLPz)
-[![en-3.png](https://i.ibb.co/4Nc7BvM/due-helper-2-3-0-en-3-local.png)](https://ibb.co/RH19LrP)
-[![en-4.png](https://i.ibb.co/pdxQXfj/due-helper-2-3-0-en-3-web.png)](https://ibb.co/jDTz4yk)
+![en-1.png](https://raw.githubusercontent.com/BenjaminYe36/Due-Helper/refs/heads/main-tauri/public/due-helper-2-4-0-en-1.png)
+![en-2.png](https://raw.githubusercontent.com/BenjaminYe36/Due-Helper/refs/heads/main-tauri/public/due-helper-2-4-0-en-2.png)
+![en-3.png](https://raw.githubusercontent.com/BenjaminYe36/Due-Helper/refs/heads/main-tauri/public/due-helper-2-4-0-en-3.png)
+![en-4.png](https://raw.githubusercontent.com/BenjaminYe36/Due-Helper/refs/heads/main-webapp/public/due-helper-2-4-0-en-3.png)
 
 ## Modifying Categories
 ### Add a category
@@ -49,6 +49,10 @@ Right click on that task and select edit. <br/>
 Check the checkbox to toggle between complete or incomplete.
 ### Delete a task
 Right click on that task, select delete in the context menu.
+### Postpone a task
+Right click on that task, hover over Postpone in the context menu then choose the duration you want to postpone.
+
+**Note:** You can customize the quick postpone durations in the `Settings & Help` page.
 ### Add a subtask
 In the add task or edit task popup, click the `Add sub-task` button, enter the description and click `Add sub-task`.
 ### Edit a subtask
